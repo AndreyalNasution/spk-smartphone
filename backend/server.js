@@ -3,6 +3,8 @@ const express = require('express');
 const path = require('path');
 
 const authRoutes = require('./src/routes/auth');
+const smartphoneRoutes = require('./src/routes/smartphones');
+
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -16,6 +18,7 @@ app.get('/api/cek', (req, res) => {
 
 // Rute API
 app.use('/api/auth', authRoutes);
+app.use('/api/smartphones', smartphoneRoutes);
 
 app.listen(PORT, () => {
   console.log(`Server jalan di http://localhost:${PORT}`);
