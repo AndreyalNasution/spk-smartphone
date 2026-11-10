@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b4a">
+  <meta name="description" content="Sistem Pendukung Keputusan Pemilihan Smartphone Terbaik dengan metode SAW.">
+  <title>Masuk · Nalar SAW</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/api.js"></script>
+  <script defer src="js/login.js"></script>
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-story" aria-labelledby="brand-title">
+      <a class="login-brand" href="index.html" aria-label="Nalar SAW, beranda">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 25.5 17 32l15-20"/><path d="M20 6.5c-7.45 0-13.5 6.05-13.5 13.5S12.55 33.5 20 33.5 33.5 27.45 33.5 20"/></svg></span>
+        <span><strong>Nalar</strong><small>KEPUTUSAN LEBIH JERNIH</small></span>
+      </a>
+      <div class="login-story-copy">
+        <p class="eyebrow">SISTEM PENDUKUNG KEPUTUSAN</p>
+        <h1 id="brand-title">Temukan pilihan yang paling <em>tepat.</em></h1>
+        <p class="login-lead">Bandingkan alternatif smartphone secara terukur dengan metode SAW—dari kriteria hingga hasil yang mudah ditelusuri.</p>
+      </div>
+      <div class="login-orbit" aria-hidden="true">
+        <div class="orbit-ring orbit-ring-one"></div><div class="orbit-ring orbit-ring-two"></div>
+        <div class="orbit-core"><span class="orbit-check"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19.5 6.8"/></svg></span></div>
+        <span class="orbit-node orbit-node-a">Kriteria</span><span class="orbit-node orbit-node-b">Bobot</span><span class="orbit-node orbit-node-c">Pilihan</span>
+      </div>
+      <p class="login-footnote">Analisis transparan, keputusan lebih yakin.</p>
+    </section>
+    <section class="login-panel" aria-labelledby="login-title">
+      <div class="login-form-wrap">
+        <div class="mobile-login-brand" aria-hidden="true"><span class="brand-mark"><svg viewBox="0 0 40 40"><path d="M9 25.5 17 32l15-20"/><path d="M20 6.5c-7.45 0-13.5 6.05-13.5 13.5S12.55 33.5 20 33.5 33.5 27.45 33.5 20"/></svg></span><strong>Nalar</strong></div>
+        <p class="eyebrow">AREA PENGELOLA</p>
+        <h2 id="login-title">Masuk ke akun</h2>
+        <p class="form-intro">Gunakan akun Anda untuk melanjutkan ke ruang analisis.</p>
+        <div id="login-message" class="form-alert" role="alert" hidden></div>
+        <form id="login-form" class="stack-form" novalidate>
+          <label for="email">Alamat email</label>
+          <div class="input-with-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg><input id="email" name="email" type="email" autocomplete="username" placeholder="nama@email.com" required></div>
+          <label for="password">Kata sandi</label>
+          <div class="input-with-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v2"/></svg><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required></div>
+          <button class="button button-primary button-wide login-submit" type="submit"><span>Masuk</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+        <p class="login-security"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 2.8 7.6 7 10 4.2-2.4 7-5.6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Sesi Anda terlindungi dengan autentikasi token.</p>
+      </div>
+      <footer class="login-copyright">Nalar SAW <span>·</span> Sistem Pendukung Keputusan</footer>
+    </section>
+  </main>
+</body>
+</html>

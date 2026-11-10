@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#176b4a">
+  <title>Ringkasan · Nalar SAW</title><link rel="stylesheet" href="../css/style.css">
+  <script defer src="../js/api.js"></script><script defer src="../js/layout.js"></script><script defer src="../js/dashboard.js"></script>
+</head>
+<body class="app-page" data-page="dashboard">
+  <div class="app-shell"><aside id="sidebar" class="sidebar"></aside><div class="main-area"><header id="topbar" class="topbar"></header>
+    <main class="page-content" id="page-content">
+      <div class="page-heading"><div><p class="eyebrow">RUANG ANALISIS</p><h1>Ringkasan keputusan</h1><p class="page-description">Pantau alternatif, bobot, dan rekomendasi dalam satu tampilan.</p></div><span class="data-label"><span></span>Data simulasi</span></div>
+      <div id="dashboard-alert"></div>
+      <section class="stats-grid" aria-label="Statistik utama">
+        <article class="stat-card"><div class="stat-top"><span class="stat-icon icon-leaf"><svg viewBox="0 0 24 24"><rect x="6" y="3.5" width="12" height="17" rx="2.5"/><path d="M10 17h4"/></svg></span><span class="stat-overline">ALTERNATIF</span></div><p class="stat-value" id="stat-smartphones">—</p><p class="stat-caption">smartphone terdaftar</p><span class="stat-accent"></span></article>
+        <article class="stat-card"><div class="stat-top"><span class="stat-icon icon-mint"><svg viewBox="0 0 24 24"><path d="M4 5.5h16M4 12h16M4 18.5h16"/><circle cx="8" cy="5.5" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="10" cy="18.5" r="2"/></svg></span><span class="stat-overline">KRITERIA</span></div><p class="stat-value" id="stat-criteria">—</p><p class="stat-caption" id="stat-criteria-mix">benefit · cost</p><span class="stat-accent"></span></article>
+        <article class="stat-card"><div class="stat-top"><span class="stat-icon icon-sand"><svg viewBox="0 0 24 24"><path d="M12 3.5v17M5.5 7h13M5.5 17h13"/><path d="m8 7 4 4 4-4M8 17l4-4 4 4"/></svg></span><span class="stat-overline">TOTAL BOBOT</span></div><p class="stat-value" id="stat-weight">—</p><p class="stat-caption" id="stat-weight-status">Memuat status bobot</p><span class="stat-accent"></span></article>
+        <article class="stat-card stat-card-featured"><div class="stat-top"><span class="stat-icon icon-white"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg></span><span class="stat-overline">REKOMENDASI TERATAS</span></div><p class="stat-value stat-value-name" id="stat-best-name">—</p><p class="stat-caption" id="stat-best-score">Menunggu data perhitungan</p><span class="stat-featured-orb"></span></article>
+      </section>
+      <section class="content-grid dashboard-grid">
+        <article class="surface-card ranking-preview-card"><div class="section-heading"><div><p class="eyebrow">HASIL SAW</p><h2>Alternatif unggulan</h2></div><a class="text-link" href="./ranking.html">Lihat semua <span aria-hidden="true">→</span></a></div><div id="dashboard-ranking" class="ranking-preview"><div class="loading-state"><span class="loader"></span>Memuat hasil peringkat…</div></div></article>
+        <article class="surface-card distribution-card"><div class="section-heading"><div><p class="eyebrow">KOMPOSISI PENILAIAN</p><h2>Distribusi bobot</h2></div><a class="text-link" href="./kriteria.html">Atur bobot <span aria-hidden="true">→</span></a></div><div id="dashboard-weights" class="weight-list"><div class="loading-state"><span class="loader"></span>Memuat kriteria…</div></div></article>
+      </section>
+      <p class="page-footnote">Rekomendasi dan nilai preferensi ditampilkan dari hasil perhitungan backend.</p>
+    </main>
+  </div></div>
+</body>
+</html>
