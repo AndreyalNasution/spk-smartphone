@@ -22,6 +22,22 @@
       location.replace('/index.html');
     }
   }
+  // Fungsi untuk mendaftar pengguna baru melalui endpoint backend
+  async function registerUser(email, password) {
+  const response = await fetch(`${API_BASE_URL}/auth/register`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({ email, password }),
+  });
+
+  const data = await response.json();
+  if (!response.ok) {
+    throw new Error(data.error || 'Gagal mendaftar');
+  }
+  return data;
+}
 
   async function request(path, options) {
     const settings = options || {};

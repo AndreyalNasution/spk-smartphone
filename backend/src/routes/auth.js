@@ -1,28 +1,41 @@
 const express = require('express');
-const { supabaseAuth } = require('../config/supabase');
-const cekLogin = require('../middleware/auth');
-
 const router = express.Router();
+const supabase = require('../config/supabase');
 
-// POST /api/auth/login
+// Endpoint Login (yang sudah ada)
 router.post('/login', async (req, res) => {
   const { email, password } = req.body;
-
-  if (!email || !password) {
-    return res.status(400).json({ pesan: 'Email dan password wajib diisi.' });
+  try {
+    const { data, error } = await supabase.auth.signInWithPassword({
+      email,
+      password,
+    });
+    if (error) throw error;
+    res.json({ token: data.session.access_token, user: data.user });
+  } catch (err) {
+    res.status(400).json({ error: err.message });
   }
-
-  const { data, error } = await supabaseAuth.auth.signInWithPassword({ email, password });
-  if (error) {
-    return res.status(401).json({ pesan: 'Email atau password salah.' });
-  }
-
-  res.json({ token: data.session.access_token, email: data.user.email });
 });
 
-// GET /api/auth/me
-router.get('/me', cekLogin, (req, res) => {
-  res.json({ email: req.user.email });
+// Endpoint Register (Tambahkan ini)
+router.post('/register', async (req, res) => {
+  const { email, password } = req.body;
+  try {
+    const { data, error } = await supabase.auth.signUp({
+      email,
+      password,
+    });
+
+    if (error) throw error;
+
+    res.status(201).json({
+      message: 'Registrasi berhasil! Silakan login.',
+      user: data.user,
+      session: data.session
+    });
+  } catch (err) {
+    res.status(400).json({ error: err.message });
+  }
 });
 
 module.exports = router;
