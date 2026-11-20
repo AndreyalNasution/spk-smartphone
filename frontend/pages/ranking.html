@@ -1,8 +1,60 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#176b4a"><title>Hasil Ranking · Nalar SAW</title><link rel="stylesheet" href="../css/style.css"><script defer src="../js/api.js"></script><script defer src="../js/layout.js"></script><script defer src="../js/ranking.js"></script></head>
-<body class="app-page" data-page="ranking"><div class="app-shell"><aside id="sidebar" class="sidebar"></aside><div class="main-area"><header id="topbar" class="topbar"></header>
-  <main class="page-content" id="page-content"><div class="page-heading"><div><p class="eyebrow">HASIL ANALISIS</p><h1>Hasil ranking</h1><p class="page-description">Urutan rekomendasi berdasarkan nilai preferensi hasil metode SAW.</p></div><span class="data-label"><span></span>Data simulasi</span></div><div id="ranking-alert"></div>
-    <section class="surface-card ranking-table-card"><div class="table-card-header"><div><h2>Urutan rekomendasi</h2><p id="ranking-summary">Menunggu hasil dari server…</p></div><a href="./perhitungan.html" class="text-link">Lihat detail perhitungan <span aria-hidden="true">→</span></a></div><div id="ranking-list" class="ranking-list"><div class="loading-state"><span class="loader"></span>Memuat hasil ranking…</div></div></section>
-    <div id="incomplete-list"></div><p class="page-footnote">Ranking dan nilai preferensi diambil langsung dari backend; frontend tidak menghitung ulang hasil.</p>
-  </main></div></div></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b4a">
+  <title>Hasil Ranking · Nalar SAW</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script defer src="../js/api.js"></script>
+  <script defer src="../js/layout.js"></script>
+  <script defer src="../js/ranking.js"></script>
+</head>
+<body class="app-page" data-page="ranking">
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar"></aside>
+
+    <div class="main-area">
+      <header id="topbar" class="topbar"></header>
+
+      <main class="page-content" id="page-content">
+        <!-- Heading Halaman -->
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">HASIL ANALISIS</p>
+            <h1>Hasil ranking</h1>
+            <p class="page-description">Urutan rekomendasi berdasarkan nilai preferensi hasil metode SAW.</p>
+          </div>
+          <span class="data-label">
+            <span></span>Data simulasi
+          </span>
+        </div>
+
+        <div id="ranking-alert"></div>
+
+        <!-- Section Urutan Rekomendasi -->
+        <section class="surface-card ranking-table-card">
+          <div class="table-card-header">
+            <div>
+              <h2>Urutan rekomendasi</h2>
+              <p id="ranking-summary">Menunggu hasil dari server…</p>
+            </div>
+            <a href="./perhitungan.html" class="text-link">
+              Lihat detail perhitungan <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div id="ranking-list" class="ranking-list">
+            <div class="loading-state">
+              <span class="loader"></span>Memuat hasil ranking…
+            </div>
+          </div>
+        </section>
+
+        <div id="incomplete-list"></div>
+
+        <p class="page-footnote">Ranking dan nilai preferensi diambil langsung dari backend; frontend tidak menghitung ulang hasil.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

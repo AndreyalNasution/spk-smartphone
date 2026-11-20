@@ -1,10 +1,99 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#176b4a"><title>Penilaian · Nalar SAW</title><link rel="stylesheet" href="../css/style.css"><script defer src="../js/api.js"></script><script defer src="../js/layout.js"></script><script defer src="../js/penilaian.js"></script></head>
-<body class="app-page" data-page="penilaian"><div class="app-shell"><aside id="sidebar" class="sidebar"></aside><div class="main-area"><header id="topbar" class="topbar"></header>
-  <main class="page-content" id="page-content"><div class="page-heading"><div><p class="eyebrow">MATRIKS KEPUTUSAN</p><h1>Penilaian alternatif</h1><p class="page-description">Klik satu baris untuk mengisi nilai semua kriteria pada smartphone tersebut.</p></div><span class="quiet-tag">NILAI &gt; 0</span></div><div id="assessment-alert"></div>
-    <section class="surface-card table-card"><div class="table-card-header"><div><h2>Matriks penilaian</h2><p id="assessment-summary">Memuat data…</p></div><span class="table-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10M13 7l5 5-5 5"/></svg>Pilih baris untuk mengubah nilai</span></div><div class="table-scroll"><table class="matrix-table"><thead id="assessment-head"><tr><th>Memuat kriteria…</th></tr></thead><tbody id="assessment-body"><tr><td><div class="loading-state"><span class="loader"></span>Memuat matriks penilaian…</div></td></tr></tbody></table></div></section>
-    <p class="page-footnote">Smartphone yang belum memiliki nilai lengkap ditandai agar mudah ditinjau.</p>
-  </main></div></div>
-  <div class="modal-backdrop" id="assessment-modal" hidden><section class="modal-card modal-wide" role="dialog" aria-modal="true" aria-labelledby="assessment-modal-title"><div class="modal-heading"><div><p class="eyebrow">ISI PENILAIAN</p><h2 id="assessment-modal-title">Nilai smartphone</h2><p id="assessment-modal-subtitle" class="modal-subtitle"></p></div><button class="icon-button" type="button" data-close-modal aria-label="Tutup">×</button></div><div id="assessment-form-alert"></div><form id="assessment-form"><div id="assessment-fields" class="assessment-fields"></div><p class="field-note">Isi seluruh kriteria dengan nilai lebih dari 0.</p><div class="form-actions"><button class="button button-quiet" type="button" data-close-modal>Batal</button><button class="button button-primary" type="submit" id="save-assessment">Simpan penilaian</button></div></form></section></div>
-</body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b4a">
+  <title>Penilaian · Nalar SAW</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script defer src="../js/api.js"></script>
+  <script defer src="../js/layout.js"></script>
+  <script defer src="../js/penilaian.js"></script>
+</head>
+<body class="app-page" data-page="penilaian">
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar"></aside>
+
+    <div class="main-area">
+      <header id="topbar" class="topbar"></header>
+
+      <main class="page-content" id="page-content">
+        <!-- Page Heading -->
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">MATRIKS KEPUTUSAN</p>
+            <h1>Penilaian alternatif</h1>
+            <p class="page-description">Klik satu baris untuk mengisi nilai semua kriteria pada smartphone tersebut.</p>
+          </div>
+          <span class="quiet-tag">NILAI > 0</span>
+        </div>
+
+        <div id="assessment-alert"></div>
+
+        <!-- Matriks Penilaian Card -->
+        <section class="surface-card table-card">
+          <div class="table-card-header">
+            <div>
+              <h2>Matriks penilaian</h2>
+              <p id="assessment-summary">Memuat data…</p>
+            </div>
+            <span class="table-hint">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 12h10M13 7l5 5-5 5" />
+              </svg>
+              Pilih baris untuk mengubah nilai
+            </span>
+          </div>
+
+          <div class="table-scroll">
+            <table class="matrix-table">
+              <thead id="assessment-head">
+                <tr>
+                  <th>Memuat kriteria…</th>
+                </tr>
+              </thead>
+              <tbody id="assessment-body">
+                <tr>
+                  <td>
+                    <div class="loading-state">
+                      <span class="loader"></span>Memuat matriks penilaian…
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <p class="page-footnote">Smartphone yang belum memiliki nilai lengkap ditandai agar mudah ditinjau.</p>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal Isi Penilaian -->
+  <div class="modal-backdrop" id="assessment-modal" hidden>
+    <section class="modal-card modal-wide" role="dialog" aria-modal="true" aria-labelledby="assessment-modal-title">
+      <div class="modal-heading">
+        <div>
+          <p class="eyebrow">ISI PENILAIAN</p>
+          <h2 id="assessment-modal-title">Nilai smartphone</h2>
+          <p id="assessment-modal-subtitle" class="modal-subtitle"></p>
+        </div>
+        <button class="icon-button" type="button" data-close-modal aria-label="Tutup">×</button>
+      </div>
+
+      <div id="assessment-form-alert"></div>
+
+      <form id="assessment-form">
+        <div id="assessment-fields" class="assessment-fields"></div>
+        <p class="field-note">Isi seluruh kriteria dengan nilai lebih dari 0.</p>
+
+        <div class="form-actions">
+          <button class="button button-quiet" type="button" data-close-modal>Batal</button>
+          <button class="button button-primary" type="submit" id="save-assessment">Simpan penilaian</button>
+        </div>
+      </form>
+    </section>
+  </div>
+</body>
+</html>
