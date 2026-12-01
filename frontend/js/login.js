@@ -6,6 +6,13 @@
   const message = document.getElementById('login-message');
   const submitButton = form.querySelector('button[type="submit"]');
 
+  // Email dari form "Mulai analisis" di landing page (login.html?email=...)
+  const prefill = new URLSearchParams(location.search).get('email');
+  if (prefill) {
+    form.elements.email.value = prefill;
+    window.setTimeout(function () { form.elements.password.focus(); }, 30);
+  }
+
   function showMessage(text) {
     message.textContent = text;
     message.hidden = !text;

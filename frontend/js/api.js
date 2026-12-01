@@ -17,9 +17,9 @@
   function redirectToLogin() {
     localStorage.removeItem(TOKEN_KEY);
     localStorage.removeItem(EMAIL_KEY);
-    // Backend static frontend di-mount pada root; halaman login ada di /index.html.
-    if (!location.pathname.endsWith('/index.html') && location.pathname !== '/') {
-      location.replace('/index.html');
+    // Halaman login ada di /login.html (index.html sekarang landing page publik).
+    if (!location.pathname.endsWith('/login.html')) {
+      location.replace('/login.html');
     }
   }
 

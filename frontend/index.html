@@ -3,50 +3,231 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#176b4a">
-  <meta name="description" content="Sistem Pendukung Keputusan Pemilihan Smartphone Terbaik dengan metode SAW.">
-  <title>Masuk · Nalar SAW</title>
+  <meta name="theme-color" content="#0e0e0e">
+  <meta name="description" content="Nalar — sistem pendukung keputusan pemilihan smartphone terbaik dengan metode SAW.">
+  <title>Nalar · SPK Pemilihan Smartphone</title>
   <link rel="stylesheet" href="css/style.css">
-  <script defer src="js/api.js"></script>
-  <script defer src="js/login.js"></script>
+  <link rel="stylesheet" href="css/landing.css">
+  <script defer src="js/landing.js"></script>
 </head>
-<body class="login-page">
-  <main class="login-layout">
-    <section class="login-story" aria-labelledby="brand-title">
-      <a class="login-brand" href="index.html" aria-label="Nalar SAW, beranda">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 25.5 17 32l15-20"/><path d="M20 6.5c-7.45 0-13.5 6.05-13.5 13.5S12.55 33.5 20 33.5 33.5 27.45 33.5 20"/></svg></span>
-        <span><strong>Nalar</strong><small>KEPUTUSAN LEBIH JERNIH</small></span>
-      </a>
-      <div class="login-story-copy">
-        <p class="eyebrow">SISTEM PENDUKUNG KEPUTUSAN</p>
-        <h1 id="brand-title">Temukan pilihan yang paling <em>tepat.</em></h1>
-        <p class="login-lead">Bandingkan alternatif smartphone secara terukur dengan metode SAW—dari kriteria hingga hasil yang mudah ditelusuri.</p>
+<body class="landing">
+
+<!-- LOADER -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-logo"><span class="brand-mark"><svg viewBox="0 0 40 40"><path d="M11 21l6 6 12-14"/></svg></span>Nalar</div>
+  <div class="loader-bar-wrap"><div class="loader-bar" id="loaderBar"></div></div>
+  <div class="loader-text">Menyiapkan perbandingan</div>
+</div>
+
+<div id="progress" aria-hidden="true"></div>
+
+<!-- NAV -->
+<nav id="mainNav" class="l-nav">
+  <a href="#top" class="brand" aria-label="Nalar, beranda">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M11 21l6 6 12-14"/></svg></span>
+    <span><strong>Nalar</strong><small>SPK SMARTPHONE</small></span>
+  </a>
+  <ul class="l-nav-links" id="navLinks">
+    <li><a href="#fitur">Fitur</a></li>
+    <li><a href="#metode">Metode</a></li>
+    <li><a href="#alur">Alur</a></li>
+    <li><a href="#mulai">Mulai</a></li>
+    <li class="l-nav-mobile-cta"><a href="login.html">Masuk</a></li>
+  </ul>
+  <div class="l-nav-right">
+    <a href="login.html" class="l-nav-cta">Masuk</a>
+    <button class="l-burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="l-hero">
+    <div class="l-hero-left">
+      <p class="l-index">0.1 <span>Beranda</span></p>
+      <div class="l-hero-copy">
+        <h1 class="l-hero-title"><span class="line"><span>Bicara soal smartphone,</span></span><span class="line"><span>mana yang paling layak?</span></span></h1>
+        <p class="l-hero-sub">Harga atau spesifikasi? Biar angka yang menjawab.</p>
+        <a href="login.html" class="text-link">Mulai analisis <span aria-hidden="true">→</span></a>
       </div>
-      <div class="login-orbit" aria-hidden="true">
-        <div class="orbit-ring orbit-ring-one"></div><div class="orbit-ring orbit-ring-two"></div>
-        <div class="orbit-core"><span class="orbit-check"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19.5 6.8"/></svg></span></div>
-        <span class="orbit-node orbit-node-a">Kriteria</span><span class="orbit-node orbit-node-b">Bobot</span><span class="orbit-node orbit-node-c">Pilihan</span>
+      <ul class="l-hero-links">
+        <li><a href="#fitur">Alternatif</a></li>
+        <li><a href="#fitur">Kriteria</a></li>
+        <li><a href="#fitur">Penilaian</a></li>
+        <li><a href="#fitur">Ranking</a></li>
+        <li><a href="#metode">Perhitungan</a></li>
+      </ul>
+    </div>
+
+    <div class="l-hero-right" aria-hidden="true">
+      <span class="l-hero-burger"><i></i><i></i></span>
+      <div class="l-hero-stage" id="heroStage">
+        <div class="l-chip" data-depth="1.6"><span>SAW</span></div>
+        <div class="device device-light l-dev-a" data-depth=".9">
+          <div class="device-screen"><b>#01</b><small>Rekomendasi</small><i></i><i></i></div>
+        </div>
+        <div class="device l-dev-b" data-depth="1.3">
+          <div class="device-screen"><b>0,8732</b><small>Nilai preferensi</small><i></i><i></i></div>
+        </div>
       </div>
-      <p class="login-footnote">Analisis transparan, keputusan lebih yakin.</p>
-    </section>
-    <section class="login-panel" aria-labelledby="login-title">
-      <div class="login-form-wrap">
-        <div class="mobile-login-brand" aria-hidden="true"><span class="brand-mark"><svg viewBox="0 0 40 40"><path d="M9 25.5 17 32l15-20"/><path d="M20 6.5c-7.45 0-13.5 6.05-13.5 13.5S12.55 33.5 20 33.5 33.5 27.45 33.5 20"/></svg></span><strong>Nalar</strong></div>
-        <p class="eyebrow">AREA PENGELOLA</p>
-        <h2 id="login-title">Masuk ke akun</h2>
-        <p class="form-intro">Gunakan akun Anda untuk melanjutkan ke ruang analisis.</p>
-        <div id="login-message" class="form-alert" role="alert" hidden></div>
-        <form id="login-form" class="stack-form" novalidate>
-          <label for="email">Alamat email</label>
-          <div class="input-with-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg><input id="email" name="email" type="email" autocomplete="username" placeholder="nama@email.com" required></div>
-          <label for="password">Kata sandi</label>
-          <div class="input-with-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v2"/></svg><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required></div>
-          <button class="button button-primary button-wide login-submit" type="submit"><span>Masuk</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </form>
-        <p class="login-security"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 2.8 7.6 7 10 4.2-2.4 7-5.6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Sesi Anda terlindungi dengan autentikasi token.</p>
+      <div class="l-hero-scroll"><span class="l-scroll-line"></span>Gulir untuk menjelajah</div>
+      <div class="l-hero-year">2026</div>
+    </div>
+  </section>
+
+  <!-- FITUR UTAMA (seperti "Signature blend") -->
+  <section class="l-band" id="fitur">
+    <div class="l-sig">
+      <div class="l-sig-intro reveal">
+        <h2 class="l-h2">Fitur utama.</h2>
+        <p class="l-body">Lima ruang kerja yang saling terhubung — dari mendata alternatif sampai membaca hasil akhir. Semua hitungan dikerjakan di server, tampilan hanya menyajikan.</p>
+        <div class="l-sig-nav">
+          <button type="button" id="sigPrev" aria-label="Sebelumnya"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+          <button type="button" id="sigNext" aria-label="Berikutnya"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
       </div>
-      <footer class="login-copyright">Nalar SAW <span>·</span> Sistem Pendukung Keputusan</footer>
-    </section>
-  </main>
+      <div class="l-sig-track" id="sigTrack">
+        <a class="l-card" href="pages/smartphone.html">
+          <span class="l-card-icon"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2"/><path d="M10.5 18h3"/></svg></span>
+          <span class="l-card-name">alternatif<svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          <span class="l-card-sub">Data smartphone</span>
+          <span class="l-dots" data-step="1"><i></i><i></i><i></i><i></i><i></i></span>
+        </a>
+        <a class="l-card" href="pages/kriteria.html">
+          <span class="l-card-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></svg></span>
+          <span class="l-card-name">kriteria<svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          <span class="l-card-sub">Bobot · benefit · cost</span>
+          <span class="l-dots" data-step="2"><i></i><i></i><i></i><i></i><i></i></span>
+        </a>
+        <a class="l-card" href="pages/penilaian.html">
+          <span class="l-card-icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17"/><path d="M3.5 9.5h17M9.5 3.5v17"/></svg></span>
+          <span class="l-card-name">penilaian<svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          <span class="l-card-sub">Matriks keputusan</span>
+          <span class="l-dots" data-step="3"><i></i><i></i><i></i><i></i><i></i></span>
+        </a>
+        <a class="l-card" href="pages/ranking.html">
+          <span class="l-card-icon"><svg viewBox="0 0 24 24"><path d="M5 20V12M12 20V5M19 20v-5"/></svg></span>
+          <span class="l-card-name">ranking<svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          <span class="l-card-sub">Urutan rekomendasi</span>
+          <span class="l-dots" data-step="4"><i></i><i></i><i></i><i></i><i></i></span>
+        </a>
+        <a class="l-card" href="pages/perhitungan.html">
+          <span class="l-card-icon"><svg viewBox="0 0 24 24"><path d="M5 5h14M5 19h14M8 5l8 7-8 7"/></svg></span>
+          <span class="l-card-name">perhitungan<svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          <span class="l-card-sub">Detail tahap SAW</span>
+          <span class="l-dots" data-step="5"><i></i><i></i><i></i><i></i><i></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT 1 (seperti "The House Blend") -->
+  <section class="l-split" id="metode">
+    <div class="l-split-text reveal">
+      <p class="eyebrow">METODE</p>
+      <h2 class="l-h2">Simple Additive Weighting.</h2>
+      <p class="l-body">SAW mencari penjumlahan terbobot dari nilai setiap alternatif pada semua kriteria. Nilai mentah dinormalisasi lebih dulu supaya harga dalam rupiah dan RAM dalam GB bisa dibandingkan di skala yang sama.</p>
+      <p class="l-body">Setelah dikalikan bobot, hasilnya dijumlahkan menjadi satu angka: nilai preferensi. Makin tinggi nilainya, makin layak smartphone itu dipilih.</p>
+      <a href="pages/perhitungan.html" class="text-link">Lihat detail perhitungan <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="l-split-visual reveal reveal-delay-1">
+      <div class="l-frame">
+        <div class="device device-light l-frame-device"><div class="device-screen"><b>#01</b><small>Ponsel A</small><i></i><i></i></div></div>
+        <div class="l-frame-info">
+          <svg class="l-frame-icon" viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg>
+          <strong class="l-frame-title">peringkat 1</strong>
+          <span class="l-frame-label">Preferensi</span>
+          <span class="l-frame-value">Vi = Σ(Wj × Rij)</span>
+          <span class="l-frame-label">Kelengkapan</span>
+          <span class="l-dots l-dots-dark" data-step="5"><i></i><i></i><i></i><i></i><i></i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT 2 (seperti "Medium Roast") -->
+  <section class="l-split l-split-reverse">
+    <div class="l-split-visual reveal">
+      <div class="l-blackcard">
+        <div class="device l-blackcard-device"><div class="device-screen"><b>C1–C5</b><small>Kriteria</small><i></i><i></i></div></div>
+        <div class="l-blackcard-info">
+          <span class="l-frame-label">Benefit</span>
+          <span class="l-blackcard-sub">RAM · Kamera · Baterai</span>
+          <span class="l-frame-label">Cost</span>
+          <span class="l-blackcard-sub">Harga</span>
+          <span class="l-frame-label l-push">Normalisasi</span>
+          <span class="l-dots l-dots-light" data-step="3"><i></i><i></i><i></i><i></i><i></i></span>
+        </div>
+      </div>
+    </div>
+    <div class="l-split-text reveal reveal-delay-1">
+      <p class="eyebrow">NORMALISASI</p>
+      <h2 class="l-h2">Benefit &amp; cost.</h2>
+      <p class="l-body">Tidak semua angka besar itu baik. RAM dan kamera termasuk <strong>benefit</strong> — makin besar makin baik. Harga termasuk <strong>cost</strong> — makin murah makin baik.</p>
+      <div class="l-formulas">
+        <div><span>Benefit</span><code>Rij = Xij / Max(Xj)</code></div>
+        <div><span>Cost</span><code>Rij = Min(Xj) / Xij</code></div>
+      </div>
+      <a href="pages/kriteria.html" class="text-link">Atur kriteria <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <!-- MARQUEE (dari kerangka ArtIn) -->
+  <div class="l-marquee" aria-hidden="true">
+    <div class="l-marquee-track">
+      <span>Alternatif</span><i></i><span>Kriteria</span><i></i><span>Bobot</span><i></i><span>Normalisasi</span><i></i><span>Preferensi</span><i></i><span>Ranking</span><i></i>
+      <span>Alternatif</span><i></i><span>Kriteria</span><i></i><span>Bobot</span><i></i><span>Normalisasi</span><i></i><span>Preferensi</span><i></i><span>Ranking</span><i></i>
+    </div>
+  </div>
+
+  <!-- ALUR (statement bernomor dari ArtIn) -->
+  <section class="l-flow" id="alur">
+    <div class="l-flow-head reveal">
+      <p class="eyebrow">ALUR KERJA</p>
+      <h2 class="l-h2">Empat langkah<br>menuju pilihan.</h2>
+    </div>
+    <ol class="l-flow-list">
+      <li class="reveal"><span class="l-flow-num">01</span><div><h3>Data alternatif</h3><p>Masukkan smartphone yang ingin dibandingkan, lengkap dengan mereknya.</p></div></li>
+      <li class="reveal reveal-delay-1"><span class="l-flow-num">02</span><div><h3>Kriteria &amp; bobot</h3><p>Tentukan apa yang penting — harga, RAM, kamera, baterai — dan seberapa besar bobotnya. Total wajib 100%.</p></div></li>
+      <li class="reveal"><span class="l-flow-num">03</span><div><h3>Isi penilaian</h3><p>Klik satu baris pada matriks, isi nilai tiap kriteria. Baris yang belum lengkap ditandai otomatis.</p></div></li>
+      <li class="reveal reveal-delay-1"><span class="l-flow-num">04</span><div><h3>Baca hasil</h3><p>Ranking tersusun dari nilai preferensi tertinggi, dan setiap tahap hitungnya bisa dicocokkan manual.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- ANGKA (seperti "Why Choose Us") -->
+  <section class="l-stats">
+    <div class="l-stat reveal"><svg viewBox="0 0 24 24"><path d="M5 5h14M5 19h14M8 5l8 7-8 7"/></svg><strong data-count="4">0</strong><span>Tahap perhitungan</span></div>
+    <div class="l-stat reveal reveal-delay-1"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14M5 16h14"/></svg><strong data-count="2">0</strong><span>Tipe kriteria</span></div>
+    <div class="l-stat reveal"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 6"/></svg><strong data-count="100" data-suffix="%">0</strong><span>Total bobot wajib</span></div>
+    <div class="l-stat reveal reveal-delay-1"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg><strong data-count="1">0</strong><span>Rekomendasi terbaik</span></div>
+  </section>
+
+  <!-- CTA (seperti "Newsletter") -->
+  <section class="l-cta" id="mulai">
+    <div class="l-cta-text reveal">
+      <h2 class="l-h2">Mulai analisis.</h2>
+      <p class="l-body">Masuk dengan akun pengelola untuk mengelola data dan melihat rekomendasi.</p>
+    </div>
+    <form class="l-cta-form reveal reveal-delay-1" action="login.html" method="get">
+      <label class="sr-only" for="cta-email">Email</label>
+      <input id="cta-email" name="email" type="email" placeholder="Email" autocomplete="email">
+      <button class="button button-primary" type="submit">Masuk</button>
+    </form>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="l-footer">
+  <p>© Nalar SAW · 2026</p>
+  <ul>
+    <li><a href="#fitur">Fitur</a></li>
+    <li><a href="#metode">Metode</a></li>
+    <li><a href="#alur">Alur</a></li>
+    <li><a href="login.html">Masuk</a></li>
+  </ul>
+  <a href="#top" class="l-totop" aria-label="Kembali ke atas"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+</footer>
+
 </body>
 </html>
