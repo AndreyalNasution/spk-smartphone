@@ -868,3 +868,31 @@ p.formula { margin-top: 8px; }
   .why-list li { grid-template-columns: 1fr 90px; }
   .why-bar { grid-column: 1 / -1; grid-row: 2; }
 }
+/* ============================================================
+   SIMULASI BOBOT
+   ============================================================ */
+.sim-card { margin-top: 18px; }
+.sim-card .table-card-header p { max-width: 720px; }
+.sim-form { padding: 22px 28px; border-bottom: 1px solid var(--line); }
+.sim-fields { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; align-items: end; }
+.sim-field { display: grid; gap: 8px; font-size: 12.5px; font-weight: 700; }
+.sim-field small { color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .1em; font-size: 9.5px; }
+.sim-input { position: relative; display: block; }
+.sim-input input { width: 100%; padding-right: 34px; font-family: var(--mono); }
+.sim-input b { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); font-weight: 600; }
+.sim-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px; margin-top: 18px; }
+.sim-total { margin-right: auto; font-family: var(--mono); font-size: 13px; }
+.sim-total-invalid { color: var(--danger); }
+.sim-result:empty { display: none; }
+.sim-note { padding: 16px 28px 0; color: var(--muted); font-size: 12.5px; }
+.sim-result table { margin-top: 10px; }
+.sim-move { font-family: var(--mono); font-size: 12.5px; font-weight: 600; }
+.sim-up { color: var(--ink); }
+.sim-down { color: var(--danger); }
+.sim-same { color: var(--muted); }
+@media (max-width: 1150px) { .sim-fields { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .sim-form { padding: 20px; }
+  .sim-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sim-actions .button { width: 100%; }
+}

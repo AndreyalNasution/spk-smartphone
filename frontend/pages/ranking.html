@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e0e0e">
-  <title>Hasil Ranking · Nalar SAW</title>
+  <title>Hasil Ranking &middot; Nalar SAW</title>
   <link rel="stylesheet" href="../css/style.css">
   <script defer src="../js/api.js"></script>
   <script defer src="../js/layout.js"></script>
   <script defer src="../js/ranking.js"></script>
+  <script defer src="../js/simulasi.js"></script>
 </head>
 <body class="app-page" data-page="ranking">
   <div class="app-shell">
@@ -37,20 +38,42 @@
           <div class="table-card-header">
             <div>
               <h2>Urutan rekomendasi</h2>
-              <p id="ranking-summary">Menunggu hasil dari server…</p>
+              <p id="ranking-summary">Menunggu hasil dari server&hellip;</p>
             </div>
             <a href="./perhitungan.html" class="text-link">
-              Lihat detail perhitungan <span aria-hidden="true">→</span>
+              Lihat detail perhitungan <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
           <div id="ranking-list" class="ranking-list">
             <div class="loading-state">
-              <span class="loader"></span>Memuat hasil ranking…
+              <span class="loader"></span>Memuat hasil ranking&hellip;
             </div>
           </div>
         </section>
 
         <div id="incomplete-list"></div>
+
+        <!-- Section Simulasi Bobot (fitur tambahan) -->
+        <section class="surface-card sim-card">
+          <div class="table-card-header">
+            <div>
+              <h2>Simulasi bobot</h2>
+              <p>Coba bobot lain tanpa mengubah data. Hasil dihitung ulang oleh backend dengan metode SAW yang sama, lalu dibandingkan dengan ranking saat ini.</p>
+            </div>
+          </div>
+          <form id="sim-form" class="sim-form" novalidate>
+            <div id="sim-fields" class="sim-fields">
+              <div class="loading-state"><span class="loader"></span>Memuat kriteria&hellip;</div>
+            </div>
+            <div class="sim-actions">
+              <span id="sim-total" class="sim-total">Total bobot: &mdash;</span>
+              <button type="button" id="sim-reset" class="button button-quiet">Kembalikan bobot asli</button>
+              <button type="submit" id="sim-run" class="button button-primary">Hitung simulasi</button>
+            </div>
+          </form>
+          <div id="sim-alert"></div>
+          <div id="sim-result" class="sim-result"></div>
+        </section>
 
         <p class="page-footnote">Ranking dan nilai preferensi diambil langsung dari backend; frontend tidak menghitung ulang hasil.</p>
       </main>
