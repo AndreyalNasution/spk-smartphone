@@ -1,0 +1,6 @@
+{
+  "installCommand": "npm install --prefix backend",
+  "buildCommand": "echo Frontend statis, tidak perlu build",
+  "outputDirectory": "frontend",
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api" }]
+}
