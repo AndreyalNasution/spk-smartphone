@@ -2,6 +2,7 @@ const express = require('express');
 const { supabase } = require('../config/supabase');
 const cekLogin = require('../middleware/auth');
 const { hitungSAW } = require('../services/saw');
+const { buatPenjelasan } = require('../services/penjelasan');
 
 const router = express.Router();
 router.use(cekLogin);
@@ -19,6 +20,7 @@ router.get('/', async (req, res) => {
 
   try {
     const hasil = hitungSAW(hp.data, krit.data, nilai.data);
+    hasil.penjelasan = buatPenjelasan(hasil); // fitur tambahan: "Kenapa peringkat segini?"
     res.json(hasil);
   } catch (err) {
     // contoh: total bobot bukan 1, atau belum ada penilaian

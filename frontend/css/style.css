@@ -844,3 +844,27 @@ p.formula { margin-top: 8px; }
   .toast-region { left: 16px; right: 16px; }
   .toast { min-width: 0; }
 }
+
+/* ============================================================
+   PENJELASAN RANKING ("Kenapa peringkat ini?")
+   ============================================================ */
+.ranking-why { grid-column: 1 / -1; margin-top: 4px; border-top: 1px dashed var(--line-strong); padding-top: 12px; }
+.ranking-why summary { cursor: pointer; font-size: 12.5px; font-weight: 700; list-style: none; display: inline-flex; align-items: center; gap: 8px; }
+.ranking-why summary::-webkit-details-marker { display: none; }
+.ranking-why summary::before { content: "+"; display: inline-grid; place-items: center; width: 18px; height: 18px; border: 1px solid currentColor; font-family: var(--mono); font-size: 12px; }
+.ranking-why[open] summary::before { content: "\2212"; }
+.ranking-why p { margin-top: 10px; max-width: 860px; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); }
+.ranking-why .why-caption { margin-top: 12px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.why-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; max-width: 760px; }
+.why-list li { display: grid; grid-template-columns: 200px 1fr 130px; align-items: center; gap: 12px; font-size: 12.5px; }
+.why-bar { height: 6px; background: var(--line); }
+.why-bar i { display: block; height: 100%; background: var(--ink); }
+.why-value { font-family: var(--mono); font-size: 12px; text-align: right; }
+.ranking-card-first .ranking-why { border-top-color: rgba(255, 255, 255, .25); }
+.ranking-card-first .ranking-why p, .ranking-card-first .why-caption { color: rgba(255, 255, 255, .7); }
+.ranking-card-first .why-bar { background: rgba(255, 255, 255, .18); }
+.ranking-card-first .why-bar i { background: var(--white); }
+@media (max-width: 760px) {
+  .why-list li { grid-template-columns: 1fr 90px; }
+  .why-bar { grid-column: 1 / -1; grid-row: 2; }
+}
